@@ -12,15 +12,23 @@ const arr = (v) => (v == null ? [] : Array.isArray(v) ? v : [v]);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const https = (u) => (u || '').replace(/^http:\/\//, 'https://');
 
-async function getXml(url, tries = 3) {
+// KOPIS 서버가 해외(GitHub 러너)에서 간헐적으로 끊기므로
+// 요청마다 30초 타임아웃 + 재시도 5회(2·4·8·16초 대기)
+async function getXml(url, tries = 5) {
   for (let i = 0; i < tries; i++) {
     try {
-      const res = await fetch(url);
-      if (!res.ok) throw new Error(res.status);
-      return parser.parse(await res.text());
+      const res = await fetch(url, { signal: AbortSignal.timeout(30_000) });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const json = parser.parse(await res.text());
+      // 인증키 오류 등은 200 응답 + <returncode>로 내려옴
+      const err = arr(json?.dbs?.db)[0];
+      if (err?.returncode && err.returncode !== '00') {
+        throw new Error(`KOPIS ${err.returncode}: ${err.errmsg}`);
+      }
+      return json;
     } catch (e) {
       if (i === tries - 1) throw e;
-      await sleep(1500 * (i + 1));
+      await sleep(2000 * 2 ** i);
     }
   }
 }
@@ -99,12 +107,27 @@ for (let i = 0; i < MONTHS_AHEAD; i++) {
 }
 
 const ids = new Set();
+let listCalls = 0;
+let listFails = 0;
 for (const g of Object.keys(GENRES)) {
   for (const [s, e] of ranges) {
-    const rows = await listByMonth(g, s, e);
-    rows.forEach((r) => ids.add(r.mt20id));
-    console.log(`${GENRES[g]} ${s}~${e}: ${rows.length}건`);
+    listCalls++;
+    try {
+      const rows = await listByMonth(g, s, e);
+      rows.forEach((r) => r.mt20id && ids.add(r.mt20id));
+      console.log(`${GENRES[g]} ${s}~${e}: ${rows.length}건`);
+    } catch (err) {
+      // 한 구간이 실패해도 나머지는 계속 수집
+      listFails++;
+      console.log(`::warning::${GENRES[g]} ${s}~${e} 목록 조회 실패: ${err.message}${err.cause ? ` (${err.cause.code || err.cause.message})` : ''}`);
+    }
   }
+}
+
+// 절반 넘게 실패하면 KOPIS 장애로 보고 중단(기존 데이터 유지)
+if (listFails > listCalls / 2) {
+  console.log(`::error::목록 조회 ${listCalls}건 중 ${listFails}건 실패 — KOPIS 장애로 판단, 데이터 갱신 중단`);
+  process.exit(1);
 }
 
 const results = [];
@@ -127,6 +150,17 @@ results.forEach((r) => {
 });
 
 results.sort((a, b) => a.from.localeCompare(b.from));
+
+// 일부 구간이 실패해 건수가 크게 줄었으면 기존 파일을 덮어쓰지 않음
+const outPath = 'data/concerts.json';
+const prevCount = existsSync(outPath)
+  ? (JSON.parse(readFileSync(outPath, 'utf8')).items || []).length
+  : 0;
+if (listFails > 0 && results.length < prevCount * 0.8) {
+  console.log(`::warning::일부 구간 실패로 ${results.length}건만 수집(기존 ${prevCount}건) — 기존 데이터 유지`);
+  process.exit(0);
+}
+
 mkdirSync('data', { recursive: true });
 writeFileSync(
   'data/concerts.json',
