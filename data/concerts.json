@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T21:02:48.695Z",
+ "updatedAt": "2026-12-04T10:43:11.726Z",
  "items": [
   {
    "id": "PF307837",
@@ -9514,6 +9514,40 @@
    ]
   },
   {
+   "id": "PF308187",
+   "name": "강은실 바이올린 독주회",
+   "from": "2026-12-08",
+   "to": "2026-12-08",
+   "venue": "금호아트홀 연세 (금호아트홀 연세)",
+   "area": "서울특별시",
+   "genre": "서양음악(클래식)",
+   "cast": "강은실, 방인주",
+   "runtime": "1시간 10분",
+   "age": "만 5세 이상",
+   "host": "지비지뮤직(gbg music)",
+   "times": "화요일(19:30)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308187_261204_113257.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 20,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 20000
+     }
+    ],
+    "min": 20000,
+    "max": 20000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016929"
+    }
+   ]
+  },
+  {
    "id": "PF307819",
    "name": "제90회 한국예술종합학교 크누아심포니오케스트라 정기연주회",
    "from": "2026-12-08",
@@ -10020,6 +10054,10 @@
     {
      "name": "놀유니버스",
      "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016024"
+    },
+    {
+     "name": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61270"
     }
    ]
   },
@@ -11761,6 +11799,40 @@
    ]
   },
   {
+   "id": "PF308204",
+   "name": "그루브재즈데이, December in Jazz: 그루버김 & 재즈업밴드",
+   "from": "2026-12-10",
+   "to": "2026-12-10",
+   "venue": "재즈클럽 그루브 (재즈클럽 그루브)",
+   "area": "서울특별시",
+   "genre": "대중음악",
+   "cast": "김준, 김선호, 김연준, 김종훈, 주부현, 윤성진, 손승우 등",
+   "runtime": "1시간 40분",
+   "age": "전체 관람가",
+   "host": "(주)그루브뮤직",
+   "times": "목요일(20:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308204_261204_132727.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 13,500원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 13500
+     }
+    ],
+    "min": 13500,
+    "max": 13500,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017138"
+    }
+   ]
+  },
+  {
    "id": "PF308009",
    "name": "015B 콘서트 [논산]",
    "from": "2026-12-10",
@@ -12248,6 +12320,69 @@
    ]
   },
   {
+   "id": "PF308250",
+   "name": "유키 구라모토 콘서트: Peacefully [고창]",
+   "from": "2026-12-10",
+   "to": "2026-12-10",
+   "venue": "고창문화의전당 (공연장)",
+   "area": "전북특별자치도",
+   "genre": "서양음악(클래식)",
+   "cast": "유키 구라모토",
+   "runtime": "1시간 40분",
+   "age": "8세 이상",
+   "host": "",
+   "times": "목요일(19:30)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308250_261204_154021.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 10,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 10000
+     }
+    ],
+    "min": 10000,
+    "max": 10000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "고창문화의전당",
+     "url": "https://ticket.gcac.kr/?p_idx=227"
+    }
+   ]
+  },
+  {
+   "id": "PF308201",
+   "name": "제12회 구미왕산초등학교 학생오케스트라 정기연주회",
+   "from": "2026-12-10",
+   "to": "2026-12-10",
+   "venue": "구미시문화예술회관 (대공연장)",
+   "area": "경상북도",
+   "genre": "서양음악(클래식)",
+   "cast": "김수관, 피재권, 박한별, 임수빈, 이하윤, 윤은채, 김주은 등",
+   "runtime": "1시간 30분",
+   "age": "만 7세 이상",
+   "host": "구미왕산초등학교",
+   "times": "목요일(19:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308201_261204_132345.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석무료",
+    "tiers": [],
+    "min": 0,
+    "max": 0,
+    "free": true
+   },
+   "booking": [
+    {
+     "name": "NHN티켓링크",
+     "url": "https://www.ticketlink.co.kr/product/67404"
+    }
+   ]
+  },
+  {
    "id": "PF308134",
    "name": "테너 김동현 독창회",
    "from": "2026-12-10",
@@ -12566,6 +12701,10 @@
     {
      "name": "놀유니버스",
      "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016557"
+    },
+    {
+     "name": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61292"
     }
    ]
   },
@@ -18519,6 +18658,10 @@
     {
      "name": "NHN티켓링크",
      "url": "https://www.ticketlink.co.kr/product/67449"
+    },
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1792330"
     }
    ]
   },
@@ -18684,6 +18827,10 @@
     {
      "name": "놀유니버스",
      "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016814"
+    },
+    {
+     "name": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61331"
     }
    ]
   },
@@ -20395,6 +20542,69 @@
    ]
   },
   {
+   "id": "PF308257",
+   "name": "우리 아이와 함께하는 첫 크리스마스 콘서트: 산타가 부탁한 음악회 (16시)",
+   "from": "2026-12-12",
+   "to": "2026-12-12",
+   "venue": "SC BRIGHT HALL (SC BRIGHT HALL)",
+   "area": "서울특별시",
+   "genre": "서양음악(클래식)",
+   "cast": "",
+   "runtime": "55분",
+   "age": "전체 관람가",
+   "host": "브라이트공연기획(BRIGHT)",
+   "times": "토요일(16:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308257_261204_160121.png",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 30,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 30000
+     }
+    ],
+    "min": 30000,
+    "max": 30000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/5/bizes/1740644"
+    }
+   ]
+  },
+  {
+   "id": "PF308254",
+   "name": "함께하는 오케스트라 IBK TOGETHER 연말 연주회 [부천]",
+   "from": "2026-12-12",
+   "to": "2026-12-12",
+   "venue": "부천아트센터 (콘서트홀)",
+   "area": "경기도",
+   "genre": "서양음악(클래식)",
+   "cast": "백윤학, 정선아 등",
+   "runtime": "1시간 40분",
+   "age": "8세 이상",
+   "host": "",
+   "times": "토요일(17:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308254_261204_155122.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석무료",
+    "tiers": [],
+    "min": 0,
+    "max": 0,
+    "free": true
+   },
+   "booking": [
+    {
+     "name": "부천아트센터",
+     "url": "https://www.bac.or.kr/product/ko/performance/253614"
+    }
+   ]
+  },
+  {
    "id": "PF308139",
    "name": "컴패션 오케스트라 나눔콘서트: A Merry Compassion [성남]",
    "from": "2026-12-12",
@@ -20970,7 +21180,7 @@
   },
   {
    "id": "PF307120",
-   "name": "우리 아이와 함께하는 첫 크리스마스 콘서트: 산타가 부탁한 음악회 (12.12)",
+   "name": "우리 아이와 함께하는 첫 크리스마스 콘서트: 산타가 부탁한 음악회 (13시)",
    "from": "2026-12-12",
    "to": "2026-12-12",
    "venue": "SC BRIGHT HALL (SC BRIGHT HALL)",
@@ -23866,6 +24076,69 @@
    ]
   },
   {
+   "id": "PF308202",
+   "name": "제1회 송포유 콰이어 정기연주회: 송포유 콰이어의 사계",
+   "from": "2026-12-13",
+   "to": "2026-12-13",
+   "venue": "로데아트센터 (콘서트홀)",
+   "area": "서울특별시",
+   "genre": "서양음악(클래식)",
+   "cast": "",
+   "runtime": "1시간 20분",
+   "age": "전체 관람가",
+   "host": "",
+   "times": "일요일(19:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308202_261204_132505.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석무료",
+    "tiers": [],
+    "min": 0,
+    "max": 0,
+    "free": true
+   },
+   "booking": [
+    {
+     "name": "엔티켓",
+     "url": "https://www.enticket.com:469/pfm/sub01_view.html?p_idx=4533"
+    }
+   ]
+  },
+  {
+   "id": "PF308184",
+   "name": "제12회 대구색소폰콰이어 정기연주회: 클래식아카이브 with saxophone [대구]",
+   "from": "2026-12-13",
+   "to": "2026-12-13",
+   "venue": "수성아트피아 (소극장 (소공연장) )",
+   "area": "대구광역시",
+   "genre": "서양음악(클래식)",
+   "cast": "남경림, 허수연, 안효주, 박현수, 윤대원, 황요한, 유주형 등",
+   "runtime": "1시간 20분",
+   "age": "만 5세 이상",
+   "host": "대구색소폰콰이어",
+   "times": "일요일(17:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308184_261204_112809.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 10,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 10000
+     }
+    ],
+    "min": 10000,
+    "max": 10000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "NHN티켓링크",
+     "url": "https://www.ticketlink.co.kr/product/67474"
+    }
+   ]
+  },
+  {
    "id": "PF308044",
    "name": "박소현의 출간기념 북콘서트, 미술관을 다시 찾은 클래식: 명화와 함께 듣는 클래식 이야기",
    "from": "2026-12-13",
@@ -26328,7 +26601,7 @@
    "booking": [
     {
      "name": "NHN티켓링크",
-     "url": "https://www.ticketlink.co.kr/product/67165"
+     "url": "https://www.ticketlink.co.kr/product/67466"
     }
    ]
   },
@@ -28582,6 +28855,40 @@
    ]
   },
   {
+   "id": "PF308193",
+   "name": "소리가 사라졌다 [대학로]",
+   "from": "2026-12-17",
+   "to": "2026-12-20",
+   "venue": "대학로 이음센터(한국장애인문화예술원) (이음홀)",
+   "area": "서울특별시",
+   "genre": "뮤지컬",
+   "cast": "노언희, 이나영, 조혜진, 박상하, 김솔지, 최보희",
+   "runtime": "1시간",
+   "age": "만 5세 이상",
+   "host": "공연예술창작소 호밀, 공연예술창작소 호밀",
+   "times": "목요일(16:30), 금요일(16:30,19:30), 토요일(11:00,15:00), 일요일(15:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308193_261204_125025.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 30,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 30000
+     }
+    ],
+    "min": 30000,
+    "max": 30000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017322"
+    }
+   ]
+  },
+  {
    "id": "PF308108",
    "name": "루피의 크리스마스 [예천]",
    "from": "2026-12-17",
@@ -28698,6 +29005,10 @@
      "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016739"
     },
     {
+     "name": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61318"
+    },
+    {
      "name": "타임티켓",
      "url": "https://timeticket.co.kr/product/7584"
     }
@@ -28772,6 +29083,44 @@
     {
      "name": "놀유니버스",
      "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014145"
+    }
+   ]
+  },
+  {
+   "id": "PF308243",
+   "name": "서귀포예술의전당 & 제주특별자치도립 서귀포예술단 공동기획, 송년음악회: Goodbye, Sing the Joy [제주 서귀포]",
+   "from": "2026-12-17",
+   "to": "2026-12-17",
+   "venue": "서귀포예술의전당 (대극장)",
+   "area": "제주특별자치도",
+   "genre": "서양음악(클래식)",
+   "cast": "이동호, 홍지민",
+   "runtime": "1시간 30분",
+   "age": "8세 이상",
+   "host": "",
+   "times": "목요일(19:30)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308243_261204_151548.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "1층석 10,000원, 2층석 5,000원",
+    "tiers": [
+     {
+      "grade": "1층석",
+      "price": 10000
+     },
+     {
+      "grade": "2층석",
+      "price": 5000
+     }
+    ],
+    "min": 5000,
+    "max": 10000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "서귀포예술의전당",
+     "url": "https://eticket.seogwipo.go.kr/performance/view?bmcode=show_seogwipo_culture&prodSeq=3000003920"
     }
    ]
   },
@@ -29819,6 +30168,40 @@
     {
      "name": "예스24",
      "url": "https://ticket.yes24.com/Perf/56247"
+    }
+   ]
+  },
+  {
+   "id": "PF308183",
+   "name": "논산 딸기엑스포 성공기원 KBS 송년콘서트",
+   "from": "2026-12-18",
+   "to": "2026-12-18",
+   "venue": "건양대학교 (문화콘서트홀)",
+   "area": "충청남도",
+   "genre": "대중음악",
+   "cast": "정재환, 이소나, 정은숙, 이수진, 권선국, 이라희, 신유식 등",
+   "runtime": "2시간 30분",
+   "age": "만 5세 이상",
+   "host": "",
+   "times": "금요일(19:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308183_261204_112329.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 10,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 10000
+     }
+    ],
+    "min": 10000,
+    "max": 10000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "논산시문화예술회관(논산아트센터)",
+     "url": "https://nonsan.moonhwain.net/rsvc/rsv_pm.html?b_id=nonsan&p_idx=101"
     }
    ]
   },
@@ -34754,6 +35137,35 @@
    ]
   },
   {
+   "id": "PF308251",
+   "name": "인사이드 아웃 [청주]",
+   "from": "2026-12-19",
+   "to": "2026-12-20",
+   "venue": "김수현드라마아트홀 (김수현드라마아트홀)",
+   "area": "충청북도",
+   "genre": "뮤지컬",
+   "cast": "",
+   "runtime": "40분",
+   "age": "5세 이상",
+   "host": "",
+   "times": "토요일 ~ 일요일(12:00,14:30,16:30)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308251_261204_154217.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석무료",
+    "tiers": [],
+    "min": 0,
+    "max": 0,
+    "free": true
+   },
+   "booking": [
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1783741"
+    }
+   ]
+  },
+  {
    "id": "PF307554",
    "name": "신데렐라 [부천]",
    "from": "2026-12-19",
@@ -36080,6 +36492,10 @@
     {
      "name": "예스24",
      "url": "https://ticket.yes24.com/Perf/61254"
+    },
+    {
+     "name": "타임티켓",
+     "url": "https://timeticket.co.kr/product/7573"
     }
    ]
   },
@@ -39914,6 +40330,78 @@
    ]
   },
   {
+   "id": "PF308247",
+   "name": "바로크 in 모던 송년음악회",
+   "from": "2026-12-20",
+   "to": "2026-12-20",
+   "venue": "예술의전당 [서울] (IBK챔버홀)",
+   "area": "서울특별시",
+   "genre": "서양음악(클래식)",
+   "cast": "임성언, 차민선, 한수혜, 이윤희, 최혜정, 변정인, 양지욱 등",
+   "runtime": "1시간 50분",
+   "age": "8세 이상",
+   "host": "클래포트",
+   "times": "일요일(14:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308247_261204_152554.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "R석 30,000원, S석 20,000원",
+    "tiers": [
+     {
+      "grade": "R석",
+      "price": 30000
+     },
+     {
+      "grade": "S석",
+      "price": 20000
+     }
+    ],
+    "min": 20000,
+    "max": 30000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017257"
+    }
+   ]
+  },
+  {
+   "id": "PF308239",
+   "name": "임수정 피아노 렉처 리사이틀",
+   "from": "2026-12-20",
+   "to": "2026-12-20",
+   "venue": "영산아트홀 (영산아트홀)",
+   "area": "서울특별시",
+   "genre": "서양음악(클래식)",
+   "cast": "임수정",
+   "runtime": "1시간 30분",
+   "age": "8세 이상",
+   "host": "케이클래식스테이지(K-CLASSIC STAGE)",
+   "times": "일요일(19:30)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308239_261204_150035.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 20,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 20000
+     }
+    ],
+    "min": 20000,
+    "max": 20000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016733"
+    }
+   ]
+  },
+  {
    "id": "PF308142",
    "name": "유니티 심포니 오케스트라 창단연주회 [제주 서귀포]",
    "from": "2026-12-20",
@@ -40343,6 +40831,10 @@
     "free": false
    },
    "booking": [
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1775292"
+    },
     {
      "name": "예스24",
      "url": "https://ticket.yes24.com/Perf/60951"
@@ -42002,6 +42494,44 @@
    ]
   },
   {
+   "id": "PF308249",
+   "name": "어울아트센터 송년음악회: 함께라서 빛나는 순간 [대구]",
+   "from": "2026-12-22",
+   "to": "2026-12-22",
+   "venue": "어울아트센터(구. 대구북구문예회관) (함지홀(대공연장))",
+   "area": "대구광역시",
+   "genre": "서양음악(클래식)",
+   "cast": "서찬영, 오국환 등",
+   "runtime": "1시간 20분",
+   "age": "8세 이상",
+   "host": "(재)행복북구문화재단(어울아트센터)",
+   "times": "화요일(19:30)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308249_261204_153402.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 20,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 20000
+     }
+    ],
+    "min": 20000,
+    "max": 20000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "NHN티켓링크",
+     "url": "https://www.ticketlink.co.kr/product/67436"
+    },
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1794389"
+    }
+   ]
+  },
+  {
    "id": "PF308055",
    "name": "A Winter Letter from Pittsburgh",
    "from": "2026-12-22",
@@ -42602,6 +43132,10 @@
     {
      "name": "놀유니버스",
      "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013784"
+    },
+    {
+     "name": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61472"
     }
    ]
   },
@@ -46918,6 +47452,48 @@
    ]
   },
   {
+   "id": "PF308218",
+   "name": "앙상블 디아파종 크리스마스 콘서트",
+   "from": "2026-12-24",
+   "to": "2026-12-24",
+   "venue": "세종문화회관 (세종체임버홀)",
+   "area": "서울특별시",
+   "genre": "서양음악(클래식)",
+   "cast": "나채원, 윤민규, 송호섭, 김형찬, 주홍진",
+   "runtime": "1시간 20분",
+   "age": "7세 이상",
+   "host": "영음예술기획",
+   "times": "목요일(19:30)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308218_261204_135836.png",
+   "state": "공연예정",
+   "price": {
+    "raw": "R석 50,000원, S석 40,000원",
+    "tiers": [
+     {
+      "grade": "R석",
+      "price": 50000
+     },
+     {
+      "grade": "S석",
+      "price": 40000
+     }
+    ],
+    "min": 40000,
+    "max": 50000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004958"
+    },
+    {
+     "name": "세종문화회관",
+     "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37911&menuNo=200320"
+    }
+   ]
+  },
+  {
    "id": "PF308010",
    "name": "크리스마스 콘서트 플러스",
    "from": "2026-12-24",
@@ -47826,6 +48402,40 @@
     {
      "name": "놀유니버스",
      "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009760"
+    }
+   ]
+  },
+  {
+   "id": "PF308234",
+   "name": "PARK DOHA Christmas Fancon: Santa Made Me Text You",
+   "from": "2026-12-25",
+   "to": "2026-12-25",
+   "venue": "온맘씨어터 (온맘씨어터)",
+   "area": "서울특별시",
+   "genre": "대중음악",
+   "cast": "",
+   "runtime": "1시간 10분",
+   "age": "전체 관람가",
+   "host": "에버그린 (Ever Green)",
+   "times": "금요일(17:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308234_261204_144814.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 66,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 66000
+     }
+    ],
+    "min": 66000,
+    "max": 66000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "멜론티켓",
+     "url": "https://ticket.melon.com/performance/index.htm?prodId=214451"
     }
    ]
   },
@@ -51174,6 +51784,10 @@
     {
      "name": "놀유니버스",
      "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26012944"
+    },
+    {
+     "name": "클립서비스주식회사",
+     "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79575"
     }
    ]
   },
@@ -52148,6 +52762,74 @@
    ]
   },
   {
+   "id": "PF308231",
+   "name": "NTX ASIA TOUR FINALE: BEYOND SCENE",
+   "from": "2026-12-26",
+   "to": "2026-12-26",
+   "venue": "쇼킹 케이팝 센터 (ShowKing K-POP Center) (ShowKing K-POP Center)",
+   "area": "서울특별시",
+   "genre": "대중음악",
+   "cast": "",
+   "runtime": "1시간 30분",
+   "age": "만 7세 이상",
+   "host": "(주)빅토리컴퍼니, (주)프리셋모먼트",
+   "times": "토요일(14:00,19:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308231_261204_144142.png",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 99,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 99000
+     }
+    ],
+    "min": 99000,
+    "max": 99000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "NHN티켓링크",
+     "url": "https://www.ticketlink.co.kr/product/67462"
+    }
+   ]
+  },
+  {
+   "id": "PF308209",
+   "name": "숲세권 라이브, 우예린 단독 공연: snowdrop",
+   "from": "2026-12-26",
+   "to": "2026-12-26",
+   "venue": "숲세권 라이브 카인드스퀘어점  (숲세권 라이브 카인드스퀘어점 )",
+   "area": "서울특별시",
+   "genre": "대중음악",
+   "cast": "우예린",
+   "runtime": "1시간 30분",
+   "age": "만 7세 이상",
+   "host": "폰드메이커스",
+   "times": "토요일(18:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308209_261204_133729.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 66,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 66000
+     }
+    ],
+    "min": 66000,
+    "max": 66000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "멜론티켓",
+     "url": "https://ticket.melon.com/performance/index.htm?prodId=214449"
+    }
+   ]
+  },
+  {
    "id": "PF308121",
    "name": "Kiss & Ride: Give & Groove",
    "from": "2026-12-26",
@@ -52284,6 +52966,10 @@
     {
      "name": "NHN티켓링크",
      "url": "https://www.ticketlink.co.kr/product/67325"
+    },
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1788947"
     }
    ]
   },
@@ -53896,6 +54582,10 @@
    },
    "booking": [
     {
+     "name": "NHN티켓링크",
+     "url": "https://www.ticketlink.co.kr/product/67251"
+    },
+    {
      "name": "네이버N예약",
      "url": "https://booking.naver.com/booking/12/bizes/1784996"
     }
@@ -54920,6 +55610,40 @@
    ]
   },
   {
+   "id": "PF308236",
+   "name": "이시현 피아노 리사이틀",
+   "from": "2026-12-26",
+   "to": "2026-12-26",
+   "venue": "예술의전당 [서울] (리사이틀홀)",
+   "area": "서울특별시",
+   "genre": "서양음악(클래식)",
+   "cast": "이시현, 홍채연",
+   "runtime": "1시간 25분",
+   "age": "8세 이상",
+   "host": "UNICO(유니코 예술기획)",
+   "times": "토요일(20:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308236_261204_145229.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 20,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 20000
+     }
+    ],
+    "min": 20000,
+    "max": 20000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017248"
+    }
+   ]
+  },
+  {
    "id": "PF308037",
    "name": "제6회 앙상블 쉼표 정기연주회",
    "from": "2026-12-26",
@@ -55680,6 +56404,40 @@
     {
      "name": "부천아트센터",
      "url": "https://www.bac.or.kr/product/ko/performance/253541"
+    }
+   ]
+  },
+  {
+   "id": "PF308203",
+   "name": "기쿠하시 연말 단독 콘서트: 너의 블루",
+   "from": "2026-12-27",
+   "to": "2026-12-27",
+   "venue": "Vel.R 벨르 (구. 벨로주 [홍대]) (Vel.R 벨르 (구. 벨로주 [홍대]))",
+   "area": "서울특별시",
+   "genre": "대중음악",
+   "cast": "오한철",
+   "runtime": "1시간 40분",
+   "age": "전체 관람가",
+   "host": "(주)엔터크라우드, 핀(PIN)",
+   "times": "일요일(18:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308203_261204_132505.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 44,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 44000
+     }
+    ],
+    "min": 44000,
+    "max": 44000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "멜론티켓",
+     "url": "https://ticket.melon.com/performance/index.htm?prodId=214434"
     }
    ]
   },
@@ -57272,6 +58030,40 @@
     {
      "name": "놀유니버스",
      "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26008628"
+    }
+   ]
+  },
+  {
+   "id": "PF308216",
+   "name": "올댓첼로 앙상블 특별기획: 두 세계, 두 소리: Demian Resonance: Human & AI [대전]",
+   "from": "2026-12-27",
+   "to": "2026-12-27",
+   "venue": "대전시립연정국악원 (작은마당)",
+   "area": "대전광역시",
+   "genre": "서양음악(클래식)",
+   "cast": "이진주, 권현진, 남정아, 이재아, 이향라, 김병은, 최문석 등",
+   "runtime": "1시간 10분",
+   "age": "5세 이상",
+   "host": "순수예술기획",
+   "times": "일요일(17:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308216_261204_135502.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 20,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 20000
+     }
+    ],
+    "min": 20000,
+    "max": 20000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017318"
     }
    ]
   },
@@ -58916,6 +59708,40 @@
    ]
   },
   {
+   "id": "PF308235",
+   "name": "부산원먼스페스티벌: 우리동네문화살롱페스타 9th, 모스힐 단독공연: One Last Doomsday!",
+   "from": "2026-12-30",
+   "to": "2026-12-30",
+   "venue": "오방가르드 (오방가르드)",
+   "area": "부산광역시",
+   "genre": "대중음악",
+   "cast": "",
+   "runtime": "1시간",
+   "age": "만 19세 이상",
+   "host": "",
+   "times": "수요일(19:30)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308235_261204_145228.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 10,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 10000
+     }
+    ],
+    "min": 10000,
+    "max": 10000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1392615"
+    }
+   ]
+  },
+  {
    "id": "PF308008",
    "name": "DSAC 문화나눔 프로젝트, 아모르 콘서트: DK (디셈버)",
    "from": "2026-12-30",
@@ -59360,6 +60186,10 @@
     {
      "name": "NHN티켓링크",
      "url": "https://www.ticketlink.co.kr/product/63276"
+    },
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1657998"
     }
    ]
   },
@@ -61051,6 +61881,44 @@
    ]
   },
   {
+   "id": "PF308200",
+   "name": "제155회 강릉시립교향악단 정기연주회",
+   "from": "2026-12-31",
+   "to": "2026-12-31",
+   "venue": "강릉아트센터 (구. 강릉문화예술관) (사임당홀 (대공연장) )",
+   "area": "강원특별자치도",
+   "genre": "서양음악(클래식)",
+   "cast": "정민, 황수미, 방신제, 국윤종, 김석준 등",
+   "runtime": "1시간 10분",
+   "age": "8세 이상",
+   "host": "강릉아트센터",
+   "times": "목요일(19:30)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308200_261204_131410.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "R석 20,000원, S석 10,000원",
+    "tiers": [
+     {
+      "grade": "R석",
+      "price": 20000
+     },
+     {
+      "grade": "S석",
+      "price": 10000
+     }
+    ],
+    "min": 10000,
+    "max": 20000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "강릉아트센터",
+     "url": "https://gn.moonhwain.net/rsvc/rsv_pm.html?b_id=gn&p_idx=1468"
+    }
+   ]
+  },
+  {
    "id": "PF308002",
    "name": "Plus Chamber Group 송년음악회: 클래식 만찬",
    "from": "2026-12-31",
@@ -61721,6 +62589,40 @@
    ]
   },
   {
+   "id": "PF308241",
+   "name": "롤링 32주년 기념공연, 재규어 중사 첫 단독 콘서트: Bad Boy Ballad",
+   "from": "2027-01-02",
+   "to": "2027-01-02",
+   "venue": "롤링홀 (롤링홀)",
+   "area": "서울특별시",
+   "genre": "대중음악",
+   "cast": "이병민",
+   "runtime": "2시간",
+   "age": "전체 관람가",
+   "host": "(주)롤링컬쳐원, 롤링홀",
+   "times": "토요일(17:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308241_261204_150852.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 55,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 55000
+     }
+    ],
+    "min": 55000,
+    "max": 55000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "멜론티켓",
+     "url": "https://ticket.melon.com/performance/index.htm?prodId=214414"
+    }
+   ]
+  },
+  {
    "id": "PF307934",
    "name": "라포엠 단독 콘서트: LA POEM SYMPHONY",
    "from": "2027-01-02",
@@ -62325,6 +63227,10 @@
     {
      "name": "네이버N예약",
      "url": "https://booking.naver.com/booking/12/bizes/1780097"
+    },
+    {
+     "name": "놀유니버스",
+     "url": "https://nol.yanolja.com/ticket/products/26017079"
     }
    ]
   },
@@ -63531,6 +64437,40 @@
    ]
   },
   {
+   "id": "PF308222",
+   "name": "어느 겨울의 광장 [대학로]",
+   "from": "2027-01-05",
+   "to": "2027-01-10",
+   "venue": "열린극장 (열린극장)",
+   "area": "서울특별시",
+   "genre": "뮤지컬",
+   "cast": "은유리, 이다윗, 김혜인, 심재민, 박희석, 조승한",
+   "runtime": "1시간 20분",
+   "age": "만 7세 이상",
+   "host": "우행시 극단, 우행시 극단",
+   "times": "화요일 ~ 금요일(19:30), 토요일 ~ 일요일(19:30)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308222_261204_140951.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 50,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 50000
+     }
+    ],
+    "min": 50000,
+    "max": 50000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017062"
+    }
+   ]
+  },
+  {
    "id": "PF301398",
    "name": "도깨비 호랑이",
    "from": "2027-01-05",
@@ -64139,6 +65079,86 @@
     {
      "name": "네이버N예약",
      "url": "https://booking.naver.com/booking/12/bizes/1746181"
+    }
+   ]
+  },
+  {
+   "id": "PF308258",
+   "name": "COOMO SOLO CONCERT, 12월 32일: HOTEL ODD",
+   "from": "2027-01-09",
+   "to": "2027-01-10",
+   "venue": "온맘씨어터 (온맘씨어터)",
+   "area": "서울특별시",
+   "genre": "대중음악",
+   "cast": "김수아",
+   "runtime": "1시간 30분",
+   "age": "8세 이상",
+   "host": "(주)ATCM, (주)ATCM, 마운드미디어",
+   "times": "토요일(18:00), 일요일(17:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308258_261204_160323.png",
+   "state": "공연예정",
+   "price": {
+    "raw": "VIP석 110,000원, 일반석 88,000원",
+    "tiers": [
+     {
+      "grade": "VIP석",
+      "price": 110000
+     },
+     {
+      "grade": "일반석",
+      "price": 88000
+     }
+    ],
+    "min": 88000,
+    "max": 110000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "멜론티켓",
+     "url": "https://ticket.melon.com/performance/index.htm?prodId=214466"
+    }
+   ]
+  },
+  {
+   "id": "PF308213",
+   "name": "장민호 전국투어 콘서트, 호시절: 호 (好) 캉스 [대구]",
+   "from": "2027-01-09",
+   "to": "2027-01-10",
+   "venue": "경북대학교 (글로벌플라자 대강당(공연장))",
+   "area": "대구광역시",
+   "genre": "대중음악",
+   "cast": "장호근",
+   "runtime": "2시간 30분",
+   "age": "8세 이상",
+   "host": "(주)밝은누리, (주)밝은누리, (주)호 엔터테인먼트",
+   "times": "토요일(17:00), 일요일(16:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308213_261204_134533.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "화이트석 154,000원, 민트석 143,000원",
+    "tiers": [
+     {
+      "grade": "화이트석",
+      "price": 154000
+     },
+     {
+      "grade": "민트석",
+      "price": 143000
+     }
+    ],
+    "min": 143000,
+    "max": 154000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1793098"
+    },
+    {
+     "name": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61380"
     }
    ]
   },
@@ -65183,6 +66203,40 @@
    ]
   },
   {
+   "id": "PF308232",
+   "name": "콧구멍을 후비면 [남양주]",
+   "from": "2027-01-09",
+   "to": "2027-01-09",
+   "venue": "다산아트홀 (다산아트홀)",
+   "area": "경기도",
+   "genre": "뮤지컬",
+   "cast": "",
+   "runtime": "55분",
+   "age": "20개월 이상",
+   "host": "극단 복주머니",
+   "times": "토요일(11:00,14:00,16:30)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308232_261204_144352.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 50,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 50000
+     }
+    ],
+    "min": 50000,
+    "max": 50000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1792345"
+    }
+   ]
+  },
+  {
    "id": "PF308000",
    "name": "오즈의 마법사 [안양]",
    "from": "2027-01-09",
@@ -66075,6 +67129,10 @@
     {
      "name": "NHN티켓링크",
      "url": "https://www.ticketlink.co.kr/product/67350"
+    },
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1794383"
     }
    ]
   },
@@ -66175,6 +67233,10 @@
     {
      "name": "놀유니버스",
      "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016429"
+    },
+    {
+     "name": "롯데콘서트홀",
+     "url": "https://www.lotteconcerthall.com/product/performance/261280"
     }
    ]
   },
@@ -66419,6 +67481,40 @@
     {
      "name": "놀유니버스",
      "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014638"
+    }
+   ]
+  },
+  {
+   "id": "PF308230",
+   "name": "Oyamada Sohei Acoustic Live in Seoul",
+   "from": "2027-01-10",
+   "to": "2027-01-10",
+   "venue": "KT&G 상상마당 라이브홀 [마포] (KT&G 상상마당 라이브홀 [마포] )",
+   "area": "서울특별시",
+   "genre": "대중음악",
+   "cast": "오야마다 소헤이",
+   "runtime": "1시간 30분",
+   "age": "전체 관람가",
+   "host": "HIGHJINKX(하이징크스)",
+   "times": "일요일(17:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308230_261204_143834.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 66,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 66000
+     }
+    ],
+    "min": 66000,
+    "max": 66000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "NHN티켓링크",
+     "url": "https://www.ticketlink.co.kr/product/67336"
     }
    ]
   },
@@ -66675,6 +67771,44 @@
     {
      "name": "네이버N예약",
      "url": "https://booking.naver.com/booking/12/bizes/1766006"
+    }
+   ]
+  },
+  {
+   "id": "PF308205",
+   "name": "꾸러기음악회, 신나는 겨울 [서울]",
+   "from": "2027-01-10",
+   "to": "2027-01-10",
+   "venue": "국립극장 (해오름극장)",
+   "area": "서울특별시",
+   "genre": "서양음악(클래식)",
+   "cast": "최신일, 김윤경, 방준경, 김경배, 이지혜 등",
+   "runtime": "1시간 40분",
+   "age": "30개월 이상",
+   "host": "(사)꾸러기예술단",
+   "times": "일요일(15:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308205_261204_133113.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "R석 60,000원, S석 50,000원",
+    "tiers": [
+     {
+      "grade": "R석",
+      "price": 60000
+     },
+     {
+      "grade": "S석",
+      "price": 50000
+     }
+    ],
+    "min": 50000,
+    "max": 60000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017283"
     }
    ]
   },
@@ -67025,6 +68159,40 @@
    ]
   },
   {
+   "id": "PF308229",
+   "name": "On Stage Concert, CELLO QUARTET",
+   "from": "2027-01-12",
+   "to": "2027-01-12",
+   "venue": "해운대문화회관 (해운홀)",
+   "area": "부산광역시",
+   "genre": "서양음악(클래식)",
+   "cast": "장주예, 어재경, 강희우, 황민혁",
+   "runtime": "1시간",
+   "age": "8세 이상",
+   "host": "해운대문화회관",
+   "times": "화요일(19:30)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308229_261204_143346.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 10,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 10000
+     }
+    ],
+    "min": 10000,
+    "max": 10000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "해운대문화회관",
+     "url": "https://hud.moonhwain.net:451/rsvc/rsv_pm.html?b_id=hud&p_idx=371"
+    }
+   ]
+  },
+  {
    "id": "PF305446",
    "name": "이 무지치 신년음악회",
    "from": "2027-01-12",
@@ -67125,6 +68293,76 @@
     {
      "name": "예스24",
      "url": "https://ticket.yes24.com/Perf/61295"
+    }
+   ]
+  },
+  {
+   "id": "PF308266",
+   "name": "The Mission: K 새벽을 연 사람들",
+   "from": "2027-01-13",
+   "to": "2027-01-17",
+   "venue": "세종문화회관 (세종대극장)",
+   "area": "서울특별시",
+   "genre": "뮤지컬",
+   "cast": "한지상, 신은총, 김동준, 강균성, 권용현, 최영재, 임정진 등",
+   "runtime": "2시간 20분",
+   "age": "7세 이상",
+   "host": "(주)블루아츠컴퍼니(BLUE ARTS COMPANY), TMM(True Music True Mind)",
+   "times": "수요일 ~ 목요일(19:30), 금요일(14:00,19:30), 토요일(14:00,18:30), 일요일(15:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308266_261204_164526.png",
+   "state": "공연예정",
+   "price": {
+    "raw": "VIP석 170,000원, R석 150,000원, S석 130,000원, A석 100,000원, B석 70,000원",
+    "tiers": [
+     {
+      "grade": "VIP석",
+      "price": 170000
+     },
+     {
+      "grade": "R석",
+      "price": 150000
+     },
+     {
+      "grade": "S석",
+      "price": 130000
+     },
+     {
+      "grade": "A석",
+      "price": 100000
+     },
+     {
+      "grade": "B석",
+      "price": 70000
+     }
+    ],
+    "min": 70000,
+    "max": 170000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "NHN티켓링크",
+     "url": "https://www.ticketlink.co.kr/product/67254"
+    },
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004950"
+    },
+    {
+     "name": "멜론티켓",
+     "url": "https://ticket.melon.com/performance/index.htm?prodId=214456"
+    },
+    {
+     "name": "세종문화회관",
+     "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37880&menuNo=200320"
+    },
+    {
+     "name": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61366"
+    },
+    {
+     "name": "클립서비스주식회사",
+     "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79591"
     }
    ]
   },
@@ -67743,6 +68981,48 @@
    ]
   },
   {
+   "id": "PF308225",
+   "name": "안성맞춤아트홀 신년음악회: 이 무지치 내한공연",
+   "from": "2027-01-15",
+   "to": "2027-01-15",
+   "venue": "안성맞춤아트홀 (대공연장)",
+   "area": "경기도",
+   "genre": "서양음악(클래식)",
+   "cast": "김연아 등",
+   "runtime": "1시간 35분",
+   "age": "8세 이상",
+   "host": "안성맞춤아트홀(안성시)",
+   "times": "금요일(19:30)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308225_261204_142003.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "R석 40,000원, S석 30,000원, A석 20,000원",
+    "tiers": [
+     {
+      "grade": "R석",
+      "price": 40000
+     },
+     {
+      "grade": "S석",
+      "price": 30000
+     },
+     {
+      "grade": "A석",
+      "price": 20000
+     }
+    ],
+    "min": 20000,
+    "max": 40000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017287"
+    }
+   ]
+  },
+  {
    "id": "PF307690",
    "name": "김선욱 베토벤 피아노 소나타 리사이틀 [창원]",
    "from": "2027-01-15",
@@ -67823,6 +69103,48 @@
     {
      "name": "놀유니버스",
      "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016686"
+    }
+   ]
+  },
+  {
+   "id": "PF308256",
+   "name": "이무진 전국투어 콘서트, 겨울 인사: From Winter [서울]",
+   "from": "2027-01-16",
+   "to": "2027-01-17",
+   "venue": "연세대학교 대강당 (연세대학교 대강당)",
+   "area": "서울특별시",
+   "genre": "대중음악",
+   "cast": "이무진",
+   "runtime": "2시간",
+   "age": "8세 이상",
+   "host": "TAJOY ENTERTAINMENT(타조이 엔터테인먼트)",
+   "times": "토요일(17:00), 일요일(16:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308256_261204_155404.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "R석 154,000원, S석 143,000원",
+    "tiers": [
+     {
+      "grade": "R석",
+      "price": 154000
+     },
+     {
+      "grade": "S석",
+      "price": 143000
+     }
+    ],
+    "min": 143000,
+    "max": 154000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "NHN티켓링크",
+     "url": "https://www.ticketlink.co.kr/product/67446"
+    },
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017258"
     }
    ]
   },
@@ -68247,6 +69569,52 @@
     {
      "name": "놀유니버스",
      "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015023"
+    }
+   ]
+  },
+  {
+   "id": "PF308165",
+   "name": "미녀와 야수 [제주]",
+   "from": "2027-01-16",
+   "to": "2027-01-16",
+   "venue": "제주문예회관 (대극장)",
+   "area": "제주특별자치도",
+   "genre": "뮤지컬",
+   "cast": "",
+   "runtime": "1시간",
+   "age": "전체 관람가",
+   "host": "즐겨찾기",
+   "times": "토요일(11:00,13:00,15:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308165_261204_100942.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "R석 40,000원, S석 30,000원",
+    "tiers": [
+     {
+      "grade": "R석",
+      "price": 40000
+     },
+     {
+      "grade": "S석",
+      "price": 30000
+     }
+    ],
+    "min": 30000,
+    "max": 40000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "NHN티켓링크",
+     "url": "https://www.ticketlink.co.kr/product/67455"
+    },
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1793724"
+    },
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017263"
     }
    ]
   },
@@ -68997,6 +70365,40 @@
    ]
   },
   {
+   "id": "PF308199",
+   "name": "소프라노 강은총 귀국 독창회",
+   "from": "2027-01-16",
+   "to": "2027-01-16",
+   "venue": "예술의전당 [서울] (리사이틀홀)",
+   "area": "서울특별시",
+   "genre": "서양음악(클래식)",
+   "cast": "강은총, 정호정",
+   "runtime": "1시간 30분",
+   "age": "8세 이상",
+   "host": "콘서트디자인",
+   "times": "토요일(14:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308199_261204_131241.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 20,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 20000
+     }
+    ],
+    "min": 20000,
+    "max": 20000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017260"
+    }
+   ]
+  },
+  {
    "id": "PF308159",
    "name": "낙동아트센터 개관 1주년 페스티벌 스페셜 오프닝: 정명훈 & 정경화, 한국 클래식의 두 거장이 여는 기적의 무대, KBS교향악단: 신세계로부터 [부산]",
    "from": "2027-01-16",
@@ -69436,7 +70838,7 @@
   },
   {
    "id": "PF308147",
-   "name": "낙동아트센터 개관1주년 부산시민윈드오케스트라의 브라스의 금빛 인사 [부산]",
+   "name": "낙동아트센터 개관1주년 페스티벌, 부산시민윈드오케스트라의 브라스의 금빛 인사 [부산]",
    "from": "2027-01-17",
    "to": "2027-01-17",
    "venue": "낙동아트센터 (앙상블극장)",
@@ -70381,6 +71783,52 @@
     {
      "name": "예스24",
      "url": "https://ticket.yes24.com/Perf/61093"
+    }
+   ]
+  },
+  {
+   "id": "PF308248",
+   "name": "조항조 전국투어 콘서트: 생각 [안양]",
+   "from": "2027-01-23",
+   "to": "2027-01-23",
+   "venue": "안양아트센터 (관악홀)",
+   "area": "경기도",
+   "genre": "대중음악",
+   "cast": "홍원표",
+   "runtime": "2시간",
+   "age": "8세 이상",
+   "host": "(주)좋은콘서트코리아, 굿초이스",
+   "times": "토요일(18:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308248_261204_153132.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "VIP석 143,000원, R석 121,000원, S석 99,000원",
+    "tiers": [
+     {
+      "grade": "VIP석",
+      "price": 143000
+     },
+     {
+      "grade": "R석",
+      "price": 121000
+     },
+     {
+      "grade": "S석",
+      "price": 99000
+     }
+    ],
+    "min": 99000,
+    "max": 143000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "NHN티켓링크",
+     "url": "https://www.ticketlink.co.kr/product/67485"
+    },
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017278"
     }
    ]
   },
@@ -71529,6 +72977,86 @@
    ]
   },
   {
+   "id": "PF308208",
+   "name": "꾸러기음악회, 신나는 겨울 [울산]",
+   "from": "2027-01-23",
+   "to": "2027-01-23",
+   "venue": "울산문화예술회관 (대공연장)",
+   "area": "울산광역시",
+   "genre": "서양음악(클래식)",
+   "cast": "최신일, 김윤경, 방준경, 김경배, 김유경 등",
+   "runtime": "1시간 40분",
+   "age": "24개월 이상",
+   "host": "(주)교문",
+   "times": "토요일(14:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308208_261204_133540.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "R석 60,000원, S석 50,000원",
+    "tiers": [
+     {
+      "grade": "R석",
+      "price": 60000
+     },
+     {
+      "grade": "S석",
+      "price": 50000
+     }
+    ],
+    "min": 50000,
+    "max": 60000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "NHN티켓링크",
+     "url": "https://www.ticketlink.co.kr/product/67496"
+    },
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1794621"
+    },
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017302"
+    }
+   ]
+  },
+  {
+   "id": "PF308176",
+   "name": "제38회 문화예술법인 메리 정기연주회, 영웅: 베토벤 3번 & 영화음악 콘서트",
+   "from": "2027-01-23",
+   "to": "2027-01-23",
+   "venue": "성남아트센터 (콘서트홀)",
+   "area": "경기도",
+   "genre": "서양음악(클래식)",
+   "cast": "김예은, 유승연, 박채린, 이시원, 이준영, 남윤미, 김현균 등",
+   "runtime": "2시간 20분",
+   "age": "만 5세 이상",
+   "host": "주식회사 메리한사람들",
+   "times": "토요일(19:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308176_261204_110518.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 20,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 20000
+     }
+    ],
+    "min": 20000,
+    "max": 20000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017150"
+    }
+   ]
+  },
+  {
    "id": "PF308155",
    "name": "금호영아티스트콘서트, 김주영 첼로 독주회",
    "from": "2027-01-23",
@@ -71795,6 +73323,60 @@
     {
      "name": "놀유니버스",
      "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26012841"
+    }
+   ]
+  },
+  {
+   "id": "PF308263",
+   "name": "소향 X 김기태 THE GREATEST: 전율 [안양]",
+   "from": "2027-01-24",
+   "to": "2027-01-24",
+   "venue": "안양아트센터 (관악홀)",
+   "area": "경기도",
+   "genre": "대중음악",
+   "cast": "김소향, 김기태",
+   "runtime": "2시간",
+   "age": "만 8세 이상",
+   "host": "(주)좋은콘서트코리아, 굿초이스",
+   "times": "일요일(18:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308263_261204_162514.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "VIP석 143,000원, R석 121,000원, S석 110,000원",
+    "tiers": [
+     {
+      "grade": "VIP석",
+      "price": 143000
+     },
+     {
+      "grade": "R석",
+      "price": 121000
+     },
+     {
+      "grade": "S석",
+      "price": 110000
+     }
+    ],
+    "min": 110000,
+    "max": 143000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "NHN티켓링크",
+     "url": "https://www.ticketlink.co.kr/product/67487"
+    },
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1795244"
+    },
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017277"
+    },
+    {
+     "name": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61444"
     }
    ]
   },
@@ -72567,6 +74149,56 @@
     {
      "name": "놀유니버스",
      "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016176"
+    }
+   ]
+  },
+  {
+   "id": "PF308269",
+   "name": "캣츠 내한공연 (Musical CATS) [성남]",
+   "from": "2027-01-29",
+   "to": "2027-01-31",
+   "venue": "성남아트센터 (오페라하우스)",
+   "area": "경기도",
+   "genre": "뮤지컬",
+   "cast": "오스틴 치코지, 브리트니 반 로거렌버그, 캐시엘 이톡-위닉, 찰리 팔로우스, 셰-잔 잡, 신디-앤 에이브러햄스, 클리토 반 로이 등",
+   "runtime": "2시간 40분",
+   "age": "만 8세 이상",
+   "host": "(주)타입커뮤니케이션, 에스앤코(S&CO)",
+   "times": "금요일(19:30), 토요일 ~ 일요일(14:00,19:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308269_261204_170137.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "젤리클석  180,000원, VIP석 180,000원, R석 150,000원, S석 120,000원, A석 80,000원",
+    "tiers": [
+     {
+      "grade": "젤리클석",
+      "price": 180000
+     },
+     {
+      "grade": "VIP석",
+      "price": 180000
+     },
+     {
+      "grade": "R석",
+      "price": 150000
+     },
+     {
+      "grade": "S석",
+      "price": 120000
+     },
+     {
+      "grade": "A석",
+      "price": 80000
+     }
+    ],
+    "min": 80000,
+    "max": 180000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017105"
     }
    ]
   },
@@ -74453,6 +76085,48 @@
    ]
   },
   {
+   "id": "PF308221",
+   "name": "누가 내 머리에 똥 쌌어? [부산 기장]",
+   "from": "2027-02-13",
+   "to": "2027-02-13",
+   "venue": "정관에듀파크 (소학대홀)",
+   "area": "부산광역시",
+   "genre": "뮤지컬",
+   "cast": "",
+   "runtime": "55분",
+   "age": "24개월 이상",
+   "host": "극단 아이 (뮤지컬)",
+   "times": "토요일(11:00,13:00,15:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308221_261204_140219.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 50,000원, 사전예약 14,900원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 50000
+     },
+     {
+      "grade": "사전예약",
+      "price": 14900
+     }
+    ],
+    "min": 14900,
+    "max": 50000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "NHN티켓링크",
+     "url": "https://www.ticketlink.co.kr/product/67471"
+    },
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1793447"
+    }
+   ]
+  },
+  {
    "id": "PF308014",
    "name": "호두까기 인형 [대구 수성]",
    "from": "2027-02-13",
@@ -75693,6 +77367,40 @@
    ]
   },
   {
+   "id": "PF308238",
+   "name": "빨간모자와 늑대 [포항]",
+   "from": "2027-03-06",
+   "to": "2027-03-06",
+   "venue": "포항시청 대잠홀 (포항시청 대잠홀)",
+   "area": "경상북도",
+   "genre": "뮤지컬",
+   "cast": "",
+   "runtime": "50분",
+   "age": "전체 관람가",
+   "host": "",
+   "times": "토요일(14:00,16:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308238_261204_145901.png",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 35,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 35000
+     }
+    ],
+    "min": 35000,
+    "max": 35000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1784509"
+    }
+   ]
+  },
+  {
    "id": "PF307850",
    "name": "틀려도 괜찮아 [부산]",
    "from": "2027-03-06",
@@ -76311,6 +78019,128 @@
    ]
   },
   {
+   "id": "PF308260",
+   "name": "헬로카봇: 카봇크루가 되어줘! [수원]",
+   "from": "2027-03-27",
+   "to": "2027-03-28",
+   "venue": "경기아트센터(구. 경기도문화의전당) (대극장)",
+   "area": "경기도",
+   "genre": "뮤지컬",
+   "cast": "",
+   "runtime": "1시간 10분",
+   "age": "24개월 이상",
+   "host": "(주)초이락컨텐츠컴퍼니, (주)하쿠나마타타, 연기획",
+   "times": "토요일(11:00,14:00,16:30), 일요일(11:00,14:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308260_261204_161131.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "R석 70,000원, S석 55,000원",
+    "tiers": [
+     {
+      "grade": "R석",
+      "price": 70000
+     },
+     {
+      "grade": "S석",
+      "price": 55000
+     }
+    ],
+    "min": 55000,
+    "max": 70000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "NHN티켓링크",
+     "url": "https://www.ticketlink.co.kr/product/67469"
+    },
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1793580"
+    },
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017292"
+    }
+   ]
+  },
+  {
+   "id": "PF308223",
+   "name": "통영국제음악제, 앙투안 타메스티와 친구들",
+   "from": "2027-03-27",
+   "to": "2027-03-27",
+   "venue": "통영국제음악당 (콘서트홀)",
+   "area": "경상남도",
+   "genre": "서양음악(클래식)",
+   "cast": "앙투안 타메스티, 알렉산드라 프루실, 이지혜",
+   "runtime": "",
+   "age": "8세 이상",
+   "host": "(재) 통영국제음악재단",
+   "times": "토요일(19:00)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308223_261204_140952.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "S석 80,000원, A석 50,000원, B석 30,000원",
+    "tiers": [
+     {
+      "grade": "S석",
+      "price": 80000
+     },
+     {
+      "grade": "A석",
+      "price": 50000
+     },
+     {
+      "grade": "B석",
+      "price": 30000
+     }
+    ],
+    "min": 30000,
+    "max": 80000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017311"
+    }
+   ]
+  },
+  {
+   "id": "PF308207",
+   "name": "금호영아티스트콘서트, 이미현 바이올린 독주회",
+   "from": "2027-03-27",
+   "to": "2027-03-27",
+   "venue": "금호아트홀 연세 (금호아트홀 연세)",
+   "area": "서울특별시",
+   "genre": "서양음악(클래식)",
+   "cast": "이미현, 조강은",
+   "runtime": "1시간 40분",
+   "age": "8세 이상",
+   "host": "금호문화재단",
+   "times": "토요일(19:30)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308207_261204_133414.gif",
+   "state": "공연예정",
+   "price": {
+    "raw": "전석 15,000원",
+    "tiers": [
+     {
+      "grade": "전석",
+      "price": 15000
+     }
+    ],
+    "min": 15000,
+    "max": 15000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "금호아트홀(금호아시아나문화재단)",
+     "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=25872&s_idx=11&vwY=2026&vwM=&se_idx="
+    }
+   ]
+  },
+  {
    "id": "PF308038",
    "name": "금호영재콘서트, 김민서 더블베이스 독주회",
    "from": "2027-03-27",
@@ -76441,6 +78271,48 @@
     {
      "name": "놀유니버스",
      "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016141"
+    }
+   ]
+  },
+  {
+   "id": "PF308166",
+   "name": "통영국제음악제, 양인모 & 로만 라비노비치",
+   "from": "2027-03-31",
+   "to": "2027-03-31",
+   "venue": "통영국제음악당 (콘서트홀)",
+   "area": "경상남도",
+   "genre": "서양음악(클래식)",
+   "cast": "양인모, 로만 라비노비치",
+   "runtime": "",
+   "age": "8세 이상",
+   "host": "",
+   "times": "수요일(21:30)",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308166_261204_101920.jpg",
+   "state": "공연예정",
+   "price": {
+    "raw": "S석 80,000원, A석 50,000원, B석 30,000원",
+    "tiers": [
+     {
+      "grade": "S석",
+      "price": 80000
+     },
+     {
+      "grade": "A석",
+      "price": 50000
+     },
+     {
+      "grade": "B석",
+      "price": 30000
+     }
+    ],
+    "min": 30000,
+    "max": 80000,
+    "free": false
+   },
+   "booking": [
+    {
+     "name": "놀유니버스",
+     "url": "https://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017313"
     }
    ]
   },
