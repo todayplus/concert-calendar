@@ -1,0 +1,6 @@
+/* 확장앱 전용 스타일 */
+html[data-mode=popup]{width:400px}
+html[data-mode=popup] body{width:400px;min-height:560px}
+.ext-open{position:fixed;right:10px;bottom:10px;z-index:2147483000;font:500 12px/1 system-ui,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;padding:8px 12px;border-radius:999px;border:0;background:#14213D;color:#fff;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.22)}
+.ext-open:hover{background:#2a3d66}
+.ext-open:focus-visible{outline:2px solid #E0533F;outline-offset:2px}
