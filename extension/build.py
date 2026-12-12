@@ -189,6 +189,8 @@ def build():
         for f in sorted(OUT.rglob('*')):
             if f.is_file():
                 z.write(f, f.relative_to(OUT).as_posix())
+    # 홈페이지(todayplus.github.io)는 버전 번호가 없는 고정 이름 zip을 내려받게 한다 — 버전을 올려도 링크가 끊기지 않음
+    shutil.copyfile(zpath, DIST / f"{CFG['slug']}-chrome-whale.zip")
     print(f'완료: {zpath.relative_to(APP)} ({zpath.stat().st_size // 1024} KB), 파일 {sum(1 for f in OUT.rglob("*") if f.is_file())}개')
 
 

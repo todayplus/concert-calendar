@@ -14,6 +14,7 @@
 
 ## 다시 빌드
 웹앱(index.html 등)을 고친 뒤 저장소 루트에서 `python3 extension/build.py` 를 실행하면 `extension/unpacked/`(압축해제 로드용)와 `extension/dist/*.zip` 이 새로 만들어집니다.
+zip은 버전 이름(`…-v1.0.0.zip`)과 버전 번호 없는 고정 이름(`…-chrome-whale.zip`) 두 가지로 생깁니다. 홈페이지(https://todayplus.github.io/extensions.html)는 고정 이름으로 연결되어 있어 버전을 올려도 링크가 끊기지 않습니다(두 파일 모두 커밋).
 버전은 `build.py` 위쪽 `CFG['version']` 에서 올립니다. 웹앱 코드가 바뀌어 빌드가 멈추면, 메시지에 나온 문자열을 `CFG['replace']` 에서 고칩니다.
 
 - 확장앱은 인라인 스크립트를 실행하지 않으므로 빌드할 때 `js/inline-N.js` 로 분리합니다.
