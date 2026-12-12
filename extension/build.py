@@ -7,10 +7,10 @@
 
 CFG = {
     "slug": "concert-calendar",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "name": "지역별 콘서트 캘린더",
     "short_name": "콘서트",
-    "desc": "공연예술통합전산망(KOPIS) 데이터로 지역·장르별 콘서트를 공연일과 예매 오픈일 기준 달력으로 봅니다.",
+    "desc": "공연예술통합전산망(KOPIS) 데이터로 지역·장르별 콘서트를 공연일 기준 달력으로 봅니다.",
     "mode": "tab",
     "live": "https://todayplus.github.io/concert-calendar/",
     "page": "index.html",

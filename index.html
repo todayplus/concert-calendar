@@ -122,7 +122,7 @@
     <select id="genre"><option value="">전체 장르</option></select>
     <input id="q" placeholder="공연명·아티스트 검색" style="min-width:170px">
     <button id="favOnly">☆ 관심만</button>
-    <div class="seg">
+    <div class="seg" id="modeSeg" style="display:none">
       <button id="mPerf" class="on">공연일</button>
       <button id="mOpen">예매오픈일</button>
     </div>
@@ -203,6 +203,8 @@ fetch('data/concerts.json?v=' + Date.now())
   .then(r => { if (!r.ok) throw new Error(`concerts.json ${r.status}`); return r.json(); })
   .then(j => {
     DATA = j.items || [];
+    // 예매 오픈 정보가 등록된 공연이 있을 때만 공연일/예매오픈일 전환 버튼을 보인다
+    document.getElementById('modeSeg').style.display = DATA.some(d => d.ticketOpen) ? '' : 'none';
     updated.textContent = ' 데이터 갱신: ' + new Date(j.updatedAt).toLocaleString('ko-KR');
     fill('area',  [...new Set(DATA.map(d => d.area).filter(Boolean))].sort());
     fill('genre', [...new Set(DATA.map(d => d.genre).filter(Boolean))].sort());
